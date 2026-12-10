@@ -100,4 +100,4 @@ is at offset 116).
 
 ## Slop disclaimer
 
-This whole repo, including the research and engineering was done by an AI agent. Proceed with caution.
+This whole repo, including the research and reverse engineering was done by an AI agent. Proceed with caution.
