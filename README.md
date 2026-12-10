@@ -93,3 +93,7 @@ is at offset 116).
   authentication and can only clear bits; setting bits returns `0xF5`.
 - The `0x04` "jump to application" frame is not sent. It makes the panel stop
   answering until it is power-cycled.
+
+## License
+
+0BSD (Zero-Clause BSD). See [LICENSE](LICENSE).

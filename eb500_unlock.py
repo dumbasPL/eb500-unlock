@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: 0BSD
 """Unlock and dump Weintek EB500 / MT500 HMI projects over the serial port.
 
 The panel accepts a 4-byte flash write without authentication.  `unlock`
