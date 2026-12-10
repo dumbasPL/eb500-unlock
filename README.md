@@ -97,3 +97,7 @@ is at offset 116).
 ## License
 
 0BSD (Zero-Clause BSD). See [LICENSE](LICENSE).
+
+## Slop disclaimer
+
+This whole repo, including the research and engineering was done by an AI agent. Proceed with caution.
